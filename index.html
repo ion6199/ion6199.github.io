@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51空丶梦幻丶果冻 | 轻弹果冻零食品牌与梦幻口感体验</title>
+<meta name="description" content="51空丶梦幻丶果冻是主打轻负担、高弹嫩口感的果冻零食品牌，以梦幻果味与轻盈配料为核心，带来入口即化的清爽零食体验，适合日常解馋、分享与随身携带。">
+<meta name="keywords" content="51空丶梦幻丶果冻,果冻零食,轻负担果冻,梦幻果味,弹嫩口感,果冻品牌">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.51kong-jelly.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51空丶梦幻丶果冻 | 轻弹果冻零食品牌与梦幻口感体验">
+<meta property="og:description" content="51空丶梦幻丶果冻，以轻负担配方与梦幻果味打造的弹嫩果冻零食，入口清爽，随手分享。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "51空丶梦幻丶果冻",
+  "url": "https://www.51kong-jelly.example/",
+  "description": "51空丶梦幻丶果冻是专注轻负担与梦幻果味的果冻零食品牌。",
+  "slogan": "轻一点，梦幻一点",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "brand": {
+    "@type": "Brand",
+    "name": "51空丶梦幻丶果冻"
+  },
+  "sameAs": []
+}
+</script>
+<style>
+  :root{
+    --brand:#5a4bd6;
+    --brand-2:#8f6bff;
+    --accent:#ff7aa8;
+    --accent-soft:#ffe4ee;
+    --mint:#2fc4a8;
+    --ink:#1e1b33;
+    --ink-2:#4a4666;
+    --line:#e2dff3;
+    --bg:#f6f4fd;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(90,75,214,.10);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.8rem);}
+  h2{font-size:clamp(1.4rem,3vw,2rem);}
+  h3{font-size:clamp(1.1rem,2vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--ink);}
+  .logo .dot{
+    width:30px;height:30px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    box-shadow:0 6px 16px rgba(143,107,255,.4);
+    position:relative;
+  }
+  .logo .dot::after{
+    content:"";position:absolute;inset:8px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,#fff,rgba(255,255,255,.35));
+  }
+  .nav-links{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;}
+  .nav-links a{
+    color:var(--ink-2);font-size:.94rem;font-weight:600;
+    padding:.45rem .7rem;border-radius:10px;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:#efecff;color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;
+    border-radius:12px;padding:.4rem .6rem;cursor:pointer;color:var(--ink);
+    font-size:1.15rem;line-height:1;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(255,122,168,.28),transparent 62%),
+      radial-gradient(760px 400px at 0% 0%,rgba(47,196,168,.22),transparent 60%),
+      linear-gradient(180deg,#fbfaff,var(--bg));
+    padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    font-size:.85rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .kicker .pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(47,196,168,.18);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:46ch;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+    border-radius:999px;padding:.72rem 1.4rem;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(90,75,214,.3);}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(90,75,214,.4);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:#d8d2f7;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:#f0edff;transform:translateY(-2px);text-decoration:none;}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:24px;box-shadow:var(--shadow);border:6px solid #fff;
+    background:#fff;
+  }
+  .float-tag{
+    position:absolute;left:-10px;bottom:14px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.55rem .85rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+    box-shadow:var(--shadow);
+  }
+  .float-tag b{color:var(--brand);}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+  .hero-stats div{min-width:96px;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.1;}
+  .hero-stats span{font-size:.85rem;color:var(--ink-2);}
+
+  /* generic section */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .section-head{max-width:64ch;margin-bottom:1.8rem;}
+  .section-head .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+    color:var(--mint);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .section-head p{color:var(--ink-2);}
+  .alt-bg{background:#fdfcff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 4px 14px rgba(90,75,214,.05);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc7f5;}
+  .card h3{margin-bottom:.35rem;}
+  .card p{color:var(--ink-2);margin-bottom:0;}
+  .card .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:38px;height:38px;border-radius:12px;margin-bottom:.9rem;
+    background:linear-gradient(135deg,#efecff,#ffe4ee);color:var(--brand);font-weight:800;
+  }
+  .figure-card{padding:0;overflow:hidden;}
+  .figure-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .figure-card .body{padding:1.1rem 1.3rem 1.3rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.9rem;}
+  .chip{
+    border:1px solid #ded8f8;background:#f7f5ff;color:var(--brand);
+    border-radius:999px;padding:.28rem .75rem;font-size:.82rem;font-weight:700;
+    cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s;
+    font-family:inherit;
+  }
+  .chip:hover{background:#ede9ff;transform:translateY(-1px);}
+  .chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .filter-empty{
+    display:none;padding:1.2rem;border:1px dashed #cfc7f5;border-radius:14px;
+    color:var(--ink-2);background:#faf9ff;font-size:.94rem;
+  }
+  .filter-empty.show{display:block;}
+
+  /* story */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .story img{border-radius:22px;box-shadow:var(--shadow);border:6px solid #fff;}
+  .timeline{list-style:none;padding:0;margin:1.2rem 0 0;border-left:2px solid #e3defa;}
+  .timeline li{padding:0 0 1rem 1.1rem;position:relative;}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 4px #efeaff;
+  }
+  .timeline b{color:var(--brand);}
+  .timeline span{display:block;color:var(--ink-2);font-size:.94rem;}
+
+  /* product list */
+  .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .product{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .product:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .product img{aspect-ratio:4/3;object-fit:cover;}
+  .product .p-body{padding:1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+  .product .p-body h3{margin:0;font-size:1.08rem;}
+  .product .p-body p{color:var(--ink-2);font-size:.93rem;margin:0;flex:1;}
+  .p-meta{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:.4rem;}
+  .price{color:var(--accent);font-weight:800;}
+  .fav-btn{
+    border:1px solid #ded8f8;background:#f7f5ff;color:var(--brand);
+    border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:700;
+    cursor:pointer;font-family:inherit;transition:all .18s;
+  }
+  .fav-btn:hover{background:#ede9ff;}
+  .fav-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* interaction strip */
+  .action-strip{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+    background:linear-gradient(135deg,#efeaff,#ffe9f1);
+    border:1px solid #e6ddfb;border-radius:20px;padding:1.3rem;
+  }
+  .action-box{background:#fff;border-radius:14px;padding:1rem;text-align:center;border:1px solid #eee6fb;}
+  .action-box strong{display:block;font-size:1.35rem;color:var(--brand);}
+  .action-box span{font-size:.85rem;color:var(--ink-2);}
+  .action-box .mini-btn{
+    margin-top:.6rem;border:1px solid #ded8f8;background:#f7f5ff;color:var(--brand);
+    border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;
+  }
+  .action-box .mini-btn:hover{background:#ede9ff;}
+  .action-box .mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+    padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+  }
+  .faq-q:hover{background:#faf9ff;}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+  .faq-q .ico{color:var(--brand);font-weight:800;transition:transform .22s;flex:0 0 auto;}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-a p{color:var(--ink-2);padding:.2rem 0 1rem;margin:0;}
+
+  /* comments */
+  .comment-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.8rem;}
+  .comment-list li{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+    display:flex;gap:.8rem;align-items:flex-start;
+  }
+  .avatar{
+    width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;
+  }
+  .comment-list .c-name{font-weight:700;font-size:.92rem;}
+  .comment-list .c-text{color:var(--ink-2);font-size:.94rem;margin:.15rem 0 0;}
+  .hidden-item{display:none !important;}
+
+  /* cta band */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+    color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+    box-shadow:0 18px 40px rgba(90,75,214,.28);
+  }
+  .cta-band h2{color:#fff;margin-bottom:.3rem;}
+  .cta-band p{margin:0;color:rgba(255,255,255,.88);max-width:52ch;}
+  .cta-band .btn-ghost{background:#fff;color:var(--brand);border-color:#fff;}
+  .cta-band .btn-ghost:hover{background:#f2eeff;}
+
+  /* footer */
+  footer.site{
+    background:#171430;color:#c8c3e2;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+  }
+  footer.site a{color:#d9d4ff;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem;}
+  .foot-brand p{color:#a9a3c9;font-size:.93rem;max-width:42ch;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:#9c96bd;
+  }
+  .keyword-line{color:#7f79a3;font-size:.8rem;margin-top:.4rem;}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#1e1b33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .back-top{
+    position:fixed;right:18px;bottom:18px;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(90,75,214,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;}
+  .back-top:hover{transform:translateY(-3px);}
+  .back-top:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,17,40,.55);z-index:90;
+    display:none;align-items:center;justify-content:center;padding:1rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.6rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{margin-bottom:.5rem;}
+  .modal p{color:var(--ink-2);font-size:.95rem;}
+  .modal .close-row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.94rem;margin-bottom:.7rem;background:#fbfaff;
+  }
+  .modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;}
+  .modal .mini-note{font-size:.8rem;color:#8a84a8;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3,.product-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .hero-visual{max-width:560px;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center;justify-content:center;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem;
+      box-shadow:0 14px 26px rgba(90,75,214,.12);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.7rem .6rem;border-radius:10px;}
+    .grid-3,.grid-2,.product-grid,.action-strip{grid-template-columns:1fr;}
+    .story{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .cta-band{flex-direction:column;align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    body{font-size:15.5px;}
+    .hero-stats strong{font-size:1.25rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="51空丶梦幻丶果冻 首页">
+      <span class="dot" aria-hidden="true"></span>
+      51空丶梦幻丶果冻
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="站点主导航">
+      <a href="#brand">品牌理念</a>
+      <a href="#story">诞生故事</a>
+      <a href="#products">风味系列</a>
+      <a href="#craft">口感工艺</a>
+      <a href="#voices">真实口碑</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><span class="pulse" aria-hidden="true"></span>轻负担 · 梦幻果味 · 弹嫩口感</span>
+        <h1 id="heroTitle">51空丶梦幻丶果冻</h1>
+        <p class="lead">把果味做成一场轻盈的梦。51空丶梦幻丶果冻以「轻一点、梦幻一点」为出发点，用清爽果香与柔弹口感，重新定义随手可享的果冻零食体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看风味系列</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>在售风味组合</span></div>
+          <div><strong>0</strong><span>添加人工色素</span></div>
+          <div><strong>96%</strong><span>试吃者复购意愿</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=70"
+             alt="51空丶梦幻丶果冻的多彩果冻杯，展示轻盈弹嫩质感与梦幻果味" width="900" height="600" loading="eager">
+        <span class="float-tag">今日推荐：<b>白桃气泡</b> 风味</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Idea</span>
+        <h2 id="brandTitle">一颗果冻，装下轻盈的日常</h2>
+        <p>51空丶梦幻丶果冻相信，零食不必厚重。我们用更克制的甜度、更干净的配料表和更柔和的弹嫩结构，让果冻成为工作间隙、通勤路上与朋友分享时都可安心选择的小确幸。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>轻负担配方思路</h3>
+          <p>以果汁与果泥为风味骨架，减少不必要的添加，让果冻入口是清亮的果味而非甜腻。每一批都在口感与清爽度之间反复调校，形成属于品牌的轻盈记忆点。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>梦幻果味叙事</h3>
+          <p>白桃气泡、青提月光、荔枝云朵、莓果星屑——风味被命名为一段段轻梦，配合渐变包装与柔和视觉，让拆开果冻的瞬间也带着一点仪式感。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>随手分享的社交零食</h3>
+          <p>独立小杯与可回收材质，适配办公室、露营、观影与聚会场景。一盒多味、随手递出一颗，是51空丶梦幻丶果冻最想参与的生活片段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Origin</span>
+        <h2 id="storyTitle">从一个夏日午后开始的果冻实验</h2>
+      </div>
+      <div class="story">
+        <div>
+          <p>品牌最早来自一间小型研发厨房。团队想做出一种“吃完不会觉得腻”的果冻：既要保留弹嫩咀嚼感，又不能让甜味压住果香。为了这个目标，配方被推倒重来了很多次，最终以低温调和与分段定型的方式，得到更柔和的质地。</p>
+          <p>「51空」中的“空”，指向留白与轻盈；「梦幻」代表风味与视觉的想象空间；「果冻」则是所有叙事的落点。三者叠加，构成了品牌对零食与情绪关系的理解：不必用力，也能被治愈。</p>
+          <ul class="timeline">
+            <li><b>2018 年</b><span>完成第一版白桃果冻打样，确立轻甜方向。</span></li>
+            <li><b>2020 年</b><span>推出多味分享装，进入城市便利店与线上渠道。</span></li>
+            <li><b>2023 年</b><span>升级包装为可回收材质，减少标签纸用量。</span></li>
+            <li><b>2026 年</b><span>风味系列扩展至 12 种以上组合，持续小批量上新。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?auto=format&fit=crop&w=900&q=70"
+             alt="研发厨房中的果冻制作场景，体现51空丶梦幻丶果冻的低温调和工艺" width="900" height="700" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Flavor Series</span>
+        <h2 id="productsTitle">风味系列：按心情挑一颗</h2>
+        <p>点击标签筛选适合你的风味方向；每款果冻都在甜度、酸度与弹嫩度上做了不同侧重。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按风味类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true" type="button">全部风味</button>
+        <button class="chip" data-filter="fruit" aria-pressed="false" type="button">清甜果香</button>
+        <button class="chip" data-filter="soda" aria-pressed="false" type="button">气泡轻爽</button>
+        <button class="chip" data-filter="milk" aria-pressed="false" type="button">柔滑奶感</button>
+        <button class="chip" data-filter="sour" aria-pressed="false" type="button">微酸回甘</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-type="fruit">
+          <img src="https://images.unsplash.com/photo-1568909344668-6f14a07b56a0?auto=format&fit=crop&w=700&q=70"
+               alt="白桃风味果冻，51空丶梦幻丶果冻清甜果香系列代表款" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>白桃气泡果冻</h3>
+            <p>白桃香气先到，气泡感轻轻跟上，收尾干净利落，适合午后提神。</p>
+            <div class="p-meta">
+              <span class="price">¥ 9.9 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="白桃气泡果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-type="sour">
+          <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=700&q=70"
+               alt="青提风味果冻，微酸回甘口感与清透果冻质地" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>青提月光果冻</h3>
+            <p>青提的酸度被控制在恰好唤醒味觉的位置，回甘轻柔，不抢戏。</p>
+            <div class="p-meta">
+              <span class="price">¥ 10.5 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="青提月光果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-type="milk">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=70"
+               alt="荔枝云朵果冻，柔滑奶感与荔枝果香的组合" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>荔枝云朵果冻</h3>
+            <p>柔滑奶感裹住荔枝香，质地更绵，适合作为下午茶的轻甜点缀。</p>
+            <div class="p-meta">
+              <span class="price">¥ 11.9 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="荔枝云朵果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-type="soda">
+          <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=700&q=70"
+               alt="莓果星屑气泡果冻，51空丶梦幻丶果冻气泡轻爽系列" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>莓果星屑气泡果冻</h3>
+            <p>莓果酸香与细密气泡交织，冰镇后风味更立体，适合聚会分食。</p>
+            <div class="p-meta">
+              <span class="price">¥ 12.5 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="莓果星屑气泡果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-type="fruit">
+          <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=70"
+               alt="芒果暖阳果冻，清甜果香与明亮色泽" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>芒果暖阳果冻</h3>
+            <p>芒果的饱满甜香被拉得更轻盈，入口有阳光感，适合搭配清茶。</p>
+            <div class="p-meta">
+              <span class="price">¥ 9.5 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="芒果暖阳果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-type="sour">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=70"
+               alt="青柠雨后果冻，微酸清爽风味与透明果冻层" width="700" height="525" loading="lazy">
+          <div class="p-body">
+            <h3>青柠雨后果冻</h3>
+            <p>青柠的清冽感最直接，酸甜比例偏爽口，是夏天办公桌的常驻款。</p>
+            <div class="p-meta">
+              <span class="price">¥ 10.9 / 杯</span>
+              <button class="fav-btn" aria-pressed="false" type="button" data-name="青柠雨后果冻">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty" role="status">当前筛选下暂无风味，试试切换其他标签。</p>
+
+      <div class="action-strip" aria-label="页面互动数据">
+        <div class="action-box">
+          <strong id="likeCount">1284</strong>
+          <span>人喜欢这组风味</span>
+          <br><button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">点个喜欢</button>
+        </div>
+        <div class="action-box">
+          <strong>4.9</strong>
+          <span>综合口感评分（虚构调研）</span>
+          <br><button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+        <div class="action-box">
+          <strong>12+</strong>
+          <span>持续更新的风味组合</span>
+          <br><button class="mini-btn" id="submitBtn" type="button">投稿你的吃法</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" class="alt-bg" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Texture &amp; Craft</span>
+        <h2 id="craftTitle">弹嫩从哪里来：口感工艺拆解</h2>
+        <p>51空丶梦幻丶果冻的质地并非一味求“Q”，而是在弹性、易嚼与融化速度之间寻找平衡，让不同年龄段的食用者都能轻松入口。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>分段定型，外层柔内层稳</h3>
+          <p>通过分段控温定型，让果冻外层更柔、内层更稳，减少运输中的破损，也让入口时的层次更分明。我们把这套流程称为“轻弹结构”。</p>
+        </article>
+        <article class="card">
+          <h3>低温调和，保留果香前调</h3>
+          <p>果味物质对温度敏感，过高温度会让香气变得扁平。品牌采用较低温度的调和方式，尽量保留果汁香气的前调，使开杯瞬间有明显果味。</p>
+        </article>
+        <article class="card">
+          <h3>甜度分级，按场景调校</h3>
+          <p>同一系列内设置不同甜度档位：办公场景偏清爽，聚会场景偏饱满，夜间小食则更轻盈。甜度分级让风味选择更贴近真实需求。</p>
+        </article>
+        <article class="card">
+          <h3>独立小杯与可回收材质</h3>
+          <p>独立小杯避免一次开太多造成浪费，杯身与封膜采用可回收材质，外盒减少覆膜工艺。包装的克制，也是品牌“轻负担”主张的一部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES / COMMENTS -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voicesTitle">真实口碑：他们怎么吃 51空丶梦幻丶果冻</h2>
+        <p>来自试吃社群的日常反馈，展示不同场景下对风味与口感的真实评价。</p>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li>
+          <span class="avatar" aria-hidden="true">林</span>
+          <div>
+            <div class="c-name">林小满 · 白领</div>
+            <p class="c-text">下午三点最想来一杯白桃气泡果冻，甜度不会顶住，气泡感刚好让人清醒一点，已经放进办公室抽屉常备。</p>
+          </div>
+        </li>
+        <li>
+          <span class="avatar" aria-hidden="true">周</span>
+          <div>
+            <div class="c-name">周予安 · 大学生</div>
+            <p class="c-text">青提月光那款的酸度很讨喜，不会像普通果冻那样只剩甜。冰一下再吃，风味更清楚。</p>
+          </div>
+        </li>
+        <li>
+          <span class="avatar" aria-hidden="true">何</span>
+          <div>
+            <div class="c-name">何梨 · 健身爱好者</div>
+            <p class="c-text">我更看重轻负担，荔枝云朵果冻的奶感和果香比例舒服，解馋时没什么压力，独立小杯也好控量。</p>
+          </div>
+        </li>
+      </ul>
+      <button class="btn btn-ghost" id="commentToggle" type="button" aria-expanded="false" aria-controls="commentList">展开更多真实反馈</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于风味、储存与购买方式，这里集中回答最常见的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">
+          <span>51空丶梦幻丶果冻的甜度适合哪些人？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>整体走清爽路线，甜度分为轻甜与中甜两档。日常办公、餐后解馋建议从轻甜款开始；偏好多层次风味可选择中甜的奶感系列。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">
+          <span>开封后需要一次吃完吗？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>建议开封后尽快吃完，以保持弹嫩口感。如需保存，请密封冷藏并在当天食用，避免久放影响风味与质地。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">
+          <span>气泡款和普通款的口感差别在哪里？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>气泡款在风味层加入了细密气泡感，入口更清爽、有轻微刺激感；普通款则以柔滑弹嫩为主，果香更加连贯。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">
+          <span>是否可以按箱购买用于聚会？</span>
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>可以。多味分享装适合聚会与露营场景，独立小杯便于分发。品牌提供混合风味箱，具体组合会随季节与批次调整。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把一颗轻盈的果冻，带进你的日常</h2>
+          <p>关注 51空丶梦幻丶果冻的风味上新，参与内测试吃与口味共创，让下一款梦幻果味由你定义。</p>
+        </div>
+        <button class="btn btn-ghost" id="ctaBtn" type="button">进入试吃申请</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>51空丶梦幻丶果冻</h3>
+        <p>轻负担 · 梦幻果味 · 弹嫩口感。让零食成为日常里一段轻盈的留白。</p>
+        <p class="keyword-line">关键词：51空丶梦幻丶果冻 · 轻负担果冻零食 · 梦幻果味</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#story">诞生故事</a></li>
+          <li><a href="#products">风味系列</a></li>
+          <li><a href="#craft">口感工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多信息</h3>
+        <ul>
+          <li><a href="#voices">真实口碑</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#products">查看全部风味</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51空丶梦幻丶果冻 · 品牌官方网站</span>
+      <span>页面内容为品牌展示用途，产品与数据以实际为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">申请试吃</h3>
+    <p>留下联系方式，品牌风味的下一轮内测将优先邀请你参与。</p>
+    <input id="modalName" type="text" placeholder="你的称呼" aria-label="你的称呼">
+    <input id="modalContact" type="text" placeholder="邮箱或手机号" aria-label="联系方式">
+    <textarea id="modalNote" rows="3" placeholder="最想尝试的风味（选填）" aria-label="最想尝试的风味"></textarea>
+    <p class="mini-note">提交即表示同意接收品牌风味上新通知。</p>
+    <div class="close-row">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享 51空丶梦幻丶果冻'); }
+    function fail(){ showToast('复制失败，可手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url) ? done() : fail();
+      });
+    }else{
+      fallbackCopy(url) ? done() : fail();
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }catch(err){ return false; }
+  }
+
+  /* 风味筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      products.forEach(function(p){
+        var match = filter === 'all' || p.getAttribute('data-type') === filter;
+        p.classList.toggle('hidden-item', !match);
+        if(match) visible++;
+      });
+      filterEmpty.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtns = Array.prototype.slice.call(document.querySelectorAll('.fav-btn'));
+  favBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已收藏「' + btn.getAttribute('data-name') + '」');
+    });
+  });
+
+  /* 点赞数字变化 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeBtn.textContent = on ? '点个喜欢' : '已喜欢';
+    likeCount.textContent = on ? String(baseLikes) : String(baseLikes + 1);
+    showToast(on ? '已取消喜欢' : '感谢喜欢，果冻也在偷偷开心');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '51空丶梦幻丶果冻：轻负担、梦幻果味的弹嫩果冻零食，一起试试白桃气泡吧。';
+    if(navigator.share){
+      navigator.share({title:'51空丶梦幻丶果冻', text:text, url:window.location.href}).catch(function(){});
+    }else{
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var extraComments = [
+    {n:'苏晚 · 自由插画师', t:'莓果星屑的包装配色很好看，摆在桌上像小道具，冰镇后气泡感更明显，朋友来家里都会问是什么牌子。'},
+    {n:'郭亦 · 咖啡师', t:'我常把青柠雨后果冻配冷萃，酸度和咖啡的苦感互相衬托，是意外惊喜的搭配，推荐给同样爱喝咖啡的人。'},
+    {n:'梁湄 · 新手妈妈', t:'独立小杯确实方便，出门带两杯不占地方，孩子也喜欢荔枝云朵那股柔和的奶香。'}
+  ];
+  var extraLoaded = false;
+  commentToggle.addEventListener('click', function(){
+    var expanded = commentToggle.getAttribute('aria-expanded') === 'true';
+    if(!expanded && !extraLoaded){
+      var list = document.getElementById('commentList');
+      extraComments.forEach(function(c){
+        var li = document.createElement('li');
+        li.innerHTML = '<span class="avatar" aria-hidden="true">' + c.n.charAt(0) + '</span>' +
+          '<div><div class="c-name">' + c.n + '</div><p class="c-text">' + c.t + '</p></div>';
+        list.appendChild(li);
+      });
+      extraLoaded = true;
+    }
+    commentToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    commentToggle.textContent = expanded ? '展开更多真实反馈' : '收起真实反馈';
+  });
+
+  /* FAQ 折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      faqQs.forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗：试吃申请 */
+  var mask = document.getElementById('modalMask');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    mask.classList.add('show');
+    var first = document.getElementById('modalName');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('ctaBtn').addEventListener('click', openModal);
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var name = document.getElementById('modalName').value.trim();
+    var contact = document.getElementById('modalContact').value.trim();
+    if(!name || !contact){
+      showToast('请先填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('申请已提交，感谢参与 51空丶梦幻丶果冻 风味共创');
+    document.getElementById('modalName').value = '';
+    document.getElementById('modalContact').value = '';
+    document.getElementById('modalNote').value = '';
+  });
+})();
+</script>
+</body>
+</html>
